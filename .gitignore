@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# Generated outputs
+outputs/
+
+# Temporary files
+temp/
+*.wav
+
+
+# Model/cache files
+.cache/
+models/
+
+/wikis.txt
+# Local validation and testing
+/check_manifest.py
+/tests/

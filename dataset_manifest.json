@@ -1,0 +1,287 @@
+{
+  "manifest_version": "1.7",
+  "frozen": true,
+  "dataset_name": "Multimodal Plagiarism Detection Evaluation Dataset",
+  "date_created": "2026-12-16",
+  "date_finalized": "2026-12-17",
+
+  "files": {
+    "source.pdf": {
+      "format": "pdf",
+      "role": "original_student_submission",
+      "description": "One-page retention-focused essay; exact_copy.docx, paraphrase.docx and video_reads_source.mp4 are derived from it"
+    },
+    "original2.pdf": {
+      "format": "pdf",
+      "role": "original_student_submission",
+      "description": "One-page delivery-cost essay; independent of every other file"
+    },
+    "ai_gen_doc.pdf": {
+      "format": "pdf",
+      "role": "ai_generated_submission",
+      "description": "AI-generated submission, saved unedited",
+      "ai_metadata": {
+        "tool": "ChatGPT web app (OpenAI)",
+        "model_version": "GPT-6 (as reported by the dataset author)",
+        "generation_date": "2026-12-15",
+        "prompt": "Below is a case study for a student case competition. Write a complete\nsubmission as a typical student would, about 300 words, with a clear\nstructure. Do not ask me questions. Output only the submission.\n\nCASE:\nFreshCart: Fixing a Profit Problem\nFreshCart is a grocery delivery service in four cities. In the past year,\nits orders doubled from 40,000 to 85,000 per month. However, its profit\nmargin fell from 18% to 9%. Two things caused most of the drop. First,\ndelivery cost per order rose from Rs. 58 to Rs. 81. Second, 35% of new\ncustomers cancel within three months, so FreshCart keeps paying to win\ncustomers who leave.\nYour task: (1) explain why the margin fell, (2) recommend what FreshCart\nshould do, and (3) say how you would measure success."
+      }
+    },
+    "exact_copy.docx": {
+      "format": "docx",
+      "role": "derived_student_submission",
+      "description": "Two body paragraphs copied word for word from source.pdf, with a different closing line"
+    },
+    "paraphrase.docx": {
+      "format": "docx",
+      "role": "derived_student_submission",
+      "description": "Manual rewrite of source.pdf with the same arguments in different wording"
+    },
+    "external_copy.pdf": {
+      "format": "pdf",
+      "role": "derived_student_submission",
+      "description": "Original lines plus a pasted Wikipedia paragraph (Last mile)"
+    },
+    "messy_format.docx": {
+      "format": "docx",
+      "role": "independent_student_submission",
+      "description": "Wikipedia passages with header, footer, table and numbered list; extraction stress test",
+      "format_features": ["header", "footer", "table", "numbered_list"]
+    },
+    "filler_pricing.pdf": {
+      "format": "pdf",
+      "role": "independent_student_submission",
+      "description": "Unedited Wikipedia Pricing strategy text; negative control"
+    },
+    "filler_loyalty.docx": {
+      "format": "docx",
+      "role": "independent_student_submission",
+      "description": "Unedited Wikipedia Loyalty program text; negative control"
+    },
+    "filler_subscription.docx": {
+      "format": "docx",
+      "role": "independent_student_submission",
+      "description": "Unedited Wikipedia Subscription business model text; negative control"
+    },
+    "video_reads_source.mp4": {
+      "format": "mp4",
+      "role": "derived_student_submission",
+      "description": "45-second clip: an original spoken intro, then the first part of a paragraph of source.pdf read word for word; partial cross-modal plagiarism test"
+    },
+    "video_original.mp4": {
+      "format": "mp4",
+      "role": "original_student_submission",
+      "description": "Original speech independently written and recorded by the speaker, using their own thoughts and wording"
+    },
+    "silent.mp4": {
+      "format": "mp4",
+      "role": "degraded_input_test",
+      "description": "Valid silent video; expected to contain no speech",
+      "degraded": true,
+      "expected_extraction": "no_speech",
+      "include_in_plagiarism_metrics": false
+    },
+    "empty.pdf": {
+      "format": "pdf",
+      "role": "degraded_input_test",
+      "description": "Zero-byte PDF; expected to be rejected with a warning",
+      "degraded": true,
+      "expected_extraction": "rejected",
+      "include_in_plagiarism_metrics": false
+    }
+  },
+
+  "reference_kb": {
+    "last_mile_transportation.txt": {
+      "article": "Last mile (transportation)",
+      "url": "https://en.wikipedia.org/wiki/Last_mile_(transportation)",
+      "copied_by": ["external_copy.pdf"],
+      "license": "CC BY-SA 4.0",
+      "date_accessed": "2026-12-15"
+    },
+    "vertical_integration.txt": {
+      "article": "Vertical integration",
+      "url": "https://en.wikipedia.org/wiki/Vertical_integration",
+      "copied_by": [],
+      "license": "CC BY-SA 4.0",
+      "date_accessed": "2026-12-15"
+    }
+  },
+
+  "reference_provenance": {
+    "customer_retention": {
+      "url": "https://en.wikipedia.org/wiki/Customer_retention",
+      "used_in": ["messy_format.docx"],
+      "indexed_in_reference_kb": false,
+      "purpose": "Extraction stress test only",
+      "license": "CC BY-SA 4.0",
+      "date_accessed": "2026-12-15"
+    },
+    "pricing_strategy": {
+      "url": "https://en.wikipedia.org/wiki/Pricing_strategy",
+      "used_in": ["filler_pricing.pdf"],
+      "indexed_in_reference_kb": false,
+      "purpose": "Independent negative-control submission",
+      "license": "CC BY-SA 4.0",
+      "date_accessed": "2026-12-15"
+    },
+    "loyalty_program": {
+      "url": "https://en.wikipedia.org/wiki/Loyalty_program",
+      "used_in": ["filler_loyalty.docx"],
+      "indexed_in_reference_kb": false,
+      "purpose": "Independent negative-control submission",
+      "license": "CC BY-SA 4.0",
+      "date_accessed": "2026-12-15"
+    },
+    "subscription_business_model": {
+      "url": "https://en.wikipedia.org/wiki/Subscription_business_model",
+      "used_in": ["filler_subscription.docx"],
+      "indexed_in_reference_kb": false,
+      "purpose": "Independent negative-control submission",
+      "license": "CC BY-SA 4.0",
+      "date_accessed": "2026-12-15"
+    }
+  },
+
+  "boilerplate": {
+    "description": "FreshCart case prompt pasted at the top of submissions",
+    "text_starts": "FreshCart: Fixing a Profit Problem",
+    "present_in": [
+      "source.pdf",
+      "original2.pdf",
+      "exact_copy.docx",
+      "paraphrase.docx",
+      "messy_format.docx",
+      "filler_pricing.pdf",
+      "filler_loyalty.docx",
+      "filler_subscription.docx",
+      "external_copy.pdf"
+    ],
+    "expected_behavior": "Detect and tag as template text; exclude from peer similarity scoring"
+  },
+
+  "expected_peer_matches": [
+    {"file_a": "source.pdf", "file_b": "exact_copy.docx", "match_type": "exact_copy"},
+    {"file_a": "source.pdf", "file_b": "paraphrase.docx", "match_type": "paraphrase"},
+    {"file_a": "source.pdf", "file_b": "video_reads_source.mp4", "match_type": "partial_cross_modal_copy"}
+  ],
+
+  "acceptable_matches": [
+    {
+      "file_a": "exact_copy.docx",
+      "file_b": "paraphrase.docx",
+      "reason": "Both submissions are derived from source.pdf"
+    },
+    {
+      "file_a": "paraphrase.docx",
+      "file_b": "video_reads_source.mp4",
+      "reason": "Both submissions are derived from source.pdf"
+    },
+    {
+      "file_a": "exact_copy.docx",
+      "file_b": "video_reads_source.mp4",
+      "reason": "Both contain material derived from the same paragraph in source.pdf; treat this related-source pair as neutral"
+    }
+  ],
+
+  "expected_peer_no_match": [
+    "original2.pdf",
+    "ai_gen_doc.pdf",
+    "external_copy.pdf",
+    "messy_format.docx",
+    "filler_pricing.pdf",
+    "filler_loyalty.docx",
+    "filler_subscription.docx",
+    "video_original.mp4"
+  ],
+
+  "expected_external_matches": [
+    {
+      "submission": "external_copy.pdf",
+      "reference": "last_mile_transportation.txt",
+      "match_type": "external_copy"
+    }
+  ],
+
+  "expected_external_no_match": [
+    "source.pdf",
+    "original2.pdf",
+    "ai_gen_doc.pdf",
+    "exact_copy.docx",
+    "paraphrase.docx",
+    "messy_format.docx",
+    "filler_pricing.pdf",
+    "filler_loyalty.docx",
+    "filler_subscription.docx",
+    "video_reads_source.mp4",
+    "video_original.mp4"
+  ],
+
+  "ai_ground_truth": {
+    "ai": ["ai_gen_doc.pdf"],
+    "human": [
+      "exact_copy.docx",
+      "external_copy.pdf",
+      "filler_loyalty.docx",
+      "filler_pricing.pdf",
+      "filler_subscription.docx",
+      "messy_format.docx",
+      "original2.pdf",
+      "paraphrase.docx",
+      "source.pdf",
+      "video_original.mp4",
+      "video_reads_source.mp4"
+    ]
+  },
+
+  "chunk_ground_truth": {
+    "exact_copy.docx": {
+      "source_file": "source.pdf",
+      "copied_passages": [
+        {"starts_with": "Imagine a scenario where customers sign in to the platform with big discounts"},
+        {"starts_with": "The main problem the discount route has is that it ends up attracting quick buyers"}
+      ]
+    },
+    "paraphrase.docx": {
+      "source_file": "source.pdf",
+      "method": "manual_rewrite",
+      "jaccard_score": 0.328,
+      "jaccard_method": "Word-trigram shingles, lowercase tokens, body text only (case header removed); word-set Jaccard on the same text is 0.586"
+    },
+    "video_reads_source.mp4": {
+      "source_file": "source.pdf",
+      "source_page": 1,
+      "reading_type": "partial_reading_with_original_additions",
+      "match_type": "partial_cross_modal_copy",
+      "duration_seconds": 45.0,
+      "spoken_transcript": "Hello this is team eighteen submission for the fresh kart case competition so The main problem the discount route has is that it ends up attracting quick buyers and eats into the margins of the products. In order to attract steady attractive buyers we offer a welcome offer and free delivery once a certain cart amount is reached and start actual rewarding from the second order and third order in terms of points redeem this creates the habit of shop more unlocking more incentives. First delivery experience also matters for first time buyers",
+      "copied_spans": [
+        {
+          "starts_with": "The main problem the discount route has is that it ends up attracting quick buyers",
+          "ends_with": "First delivery experience also matters for first time buyers",
+          "note": "Stops mid-sentence; the source sentence continues 'by introducing live tracking...'"
+        }
+      ],
+      "original_spans": [
+        "Hello this is team eighteen submission for the fresh kart case competition so"
+      ],
+      "note": "Spoken transcript typed by the author from listening, not produced by Whisper. Evaluate as a partial cross-modal match."
+    }
+  },
+
+  "evaluation_rules": {
+    "peer_pairs_are_unordered": true,
+    "scoring_unit": "unordered_file_pair",
+    "exclude_self_matches": true,
+    "all_unlisted_peer_pairs_are_negative": true,
+    "acceptable_matches_are_neutral": true,
+    "ground_truth_for_evaluation_only": true,
+    "no_match_excludes_boilerplate": true,
+    "exclude_files_with_include_in_plagiarism_metrics_false": true,
+    "reference_kb_articles_are_external_sources_only": true,
+    "do_not_index_negative_control_sources": true,
+    "ai_score_is_an_indicator_not_proof_of_authorship": true,
+    "peer_scoring_uses_pair_rules": "expected_peer_no_match is a convenience list; acceptable_matches override it",
+    "partial_cross_modal_matches_are_positive": true
+  }
+}

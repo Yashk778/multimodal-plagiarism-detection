@@ -1,0 +1,29 @@
+
+# Document extraction
+PyMuPDF
+python-docx
+
+# Video transcription
+faster-whisper
+groq
+
+# Embeddings and vector database
+sentence-transformers
+chromadb
+
+# Plagiarism detection
+rapidfuzz
+
+# AI-content detection
+scikit-learn
+
+# Data processing
+numpy
+pandas
+tqdm
+
+# Environment configuration
+python-dotenv
+
+# Testing
+pytest
