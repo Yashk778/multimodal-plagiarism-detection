@@ -9,15 +9,11 @@ from src.preprocessor.cleaner import clean_records
 
 from src.preprocessor.chunker import chunk_records
 
-input_dir=Path("sample_submissions")
-output_dir = Path("outputs")
-output_dir.mkdir(exist_ok=True)
+def main(input_dir="sample_submissions", output_dir="outputs"):
 
-def main():
-
-    input_dir=Path("sample_submissions")
-    output_dir = Path("outputs")
-    output_dir.mkdir(exist_ok=True)
+    input_dir = Path(input_dir)
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     supported_types = [".pdf", ".docx", ".mp4"]
 
@@ -35,6 +31,7 @@ def main():
         raise ValueError(f"Duplicate file stem found:{duplicates}")
 
     all_chunks = []
+    document_warnings = {}
 
     #Extarction ,cleaning,chunking
 
@@ -57,16 +54,23 @@ def main():
 
         #Display extraction erros and warnings
 
+        messages = result.get("errors", []) + result.get("warnings", [])
+        if messages:
+            document_warnings[doc_id] = "; ".join(str(item) for item in messages)
+
         for error in result.get("errors",[]):
             print("ERROR: ",error)
 
         for warning in result.get("warnings",[]):
             print("WARNING:",warning)
 
-        records = result["records"]
+        records = result.get("records", [])
 
         if not records:
             print("No records extartced,skipping file")
+            document_warnings.setdefault(
+                doc_id, "No usable records were extracted."
+            )
             continue
 
         #assign doc_id to all records
@@ -108,6 +112,8 @@ def main():
     print("\nInput pipeline completed!")
     print("Total chunks:", len(all_chunks))
     print("Saved to:", output_file)
+
+    return all_chunks, input_files, document_warnings
 
 
 if __name__ == "__main__":

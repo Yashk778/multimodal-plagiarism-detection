@@ -1,0 +1,32 @@
+OUTPUT of Glyph:
+
+Loading GLYPH detector...
+Invalid model-index. Not loading eval results into CardData.
+Invalid model-index. Not loading eval results into CardData.
+Invalid model-index. Not loading eval results into CardData.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\yk\data sci\PROJECTS\Unstop_assignment\venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Yashbhun\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+model.safetensors: downloading bytes: █████████████████████████████████████████████████████████████████████████████████████████████████████|  699MB, 2.01MB/s  
+model.safetensors: reconstructing file: 100%|█████████████████████████████████████████████████████████████████████████████████████|  738MB /  738MB, 5.58MB/s  
+C:\yk\data sci\PROJECTS\Unstop_assignment\venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Yashbhun\.cache\huggingface\hub\models--ogmatrixllm--glyph-v1.1. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████| 202/202 [00:00<00:00, 429.85it/s]
+Labels: {0: 'LABEL_0', 1: 'LABEL_1'}
+
+ ==================================================
+DOCUMENT: AI_GENERATED
+Human: 97.54 %
+AI: 2.46 %
+
+ ==================================================
+DOCUMENT: HUMAN_WRITTEN
+Human: 98.35 %
+AI: 1.65 %
+
+ ==================================================
+DOCUMENT: PDF_EXTRACTED
+Human: 97.15 %
+AI: 2.85 %

@@ -15,6 +15,9 @@ chromadb
 rapidfuzz
 
 # AI-content detection
+transformers
+torch
+sentencepiece
 scikit-learn
 
 # Data processing

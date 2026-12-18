@@ -1,0 +1,172 @@
+OUTPUT of DistilGPT-2 (Perplexity + Burstiness):
+
+
+AI DETECTOR RESULTS
+
+Document: ai_gen_doc
+Word count: 376
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+
+SENTENCE-LEVEL ANALYSIS
+
+Sentence 1
+Text: freshcart: fixing the profit problem 1
+Perplexity: 3166.0
+
+Sentence 2
+Text: understanding the problem freshcart has successfully doubled its monthly orders from 40,000 to 85,000, showing strong business growth
+Perplexity: 223.67
+
+Sentence 3
+Text: however, its profit margin has dropped from 18% to 9%
+Perplexity: 50.49
+
+Sentence 4
+Text: this indicates that the company is growing its customer base without controlling its operating costs
+Perplexity: 72.18
+
+Sentence 5
+Text: there are two major reasons behind this decline
+Perplexity: 126.01
+
+Sentence 6
+Text: first, delivery cost per order increased from ₹58 to ₹81, a rise of approximately 40%
+Perplexity: 46.53
+
+Sentence 7
+Text: with more orders, this increase significantly affects overall expenses
+Perplexity: 715.4
+
+Sentence 8
+Text: with more orders, this increase significantly affects overall expenses
+Perplexity: 715.4
+
+Sentence 9
+Text: second, 35% of new customers leave within three months
+Perplexity: 90.56
+
+Sentence 10
+Text: this means freshcart continuously spends money on acquiring new customers instead of building long-term customer relationships
+Perplexity: 407.57
+
+Sentence 11
+Text: recommended solutions i recommend that freshcart focus on three key areas: a
+Perplexity: 1019.43
+
+Sentence 12
+Text: optimize delivery costs: introduce route optimization using technology to reduce unnecessary travel
+Perplexity: 800.16
+
+Sentence 13
+Text: group orders based on nearby locations and encourage customers to choose flexible delivery slots
+Perplexity: 485.97
+
+Sentence 14
+Text: this will help delivery partners handle more orders efficiently
+Perplexity: 831.28
+
+Sentence 15
+Text: this will help delivery partners handle more orders efficiently
+Perplexity: 831.28
+
+Sentence 16
+Text: improve customer retention: introduce a loyalty programme with discounts, reward points and exclusive benefits for repeat customers
+Perplexity: 163.16
+
+Sentence 17
+Text: freshcart should also analyze customer feedback to understand why customers leave and improve service quality, product availability and delivery reliability
+Perplexity: 145.02
+
+Sentence 18
+Text: focus on profitable growth: instead of spending heavily on acquiring new customers, freshcart should prioritize retaining existing customers
+Perplexity: 394.04
+
+Sentence 19
+Text: it can introduce minimum order values for free delivery and promote product bundles to increase average order value
+Perplexity: 427.3
+
+Sentence 20
+Text: it can introduce minimum order values for free delivery and promote product bundles to increase average order value
+Perplexity: 427.3
+
+Sentence 21
+Text: measuring success freshcart should track the following key performance indicators (kpis): ●​ profit margin: target an improvement from 9% to 14% within six months
+Perplexity: 504.54
+
+Sentence 22
+Text: ●​ delivery cost per order: reduce the cost from ₹81 to below ₹65
+Perplexity: 130.3
+
+Sentence 23
+Text: ●​ customer churn: reduce three-month customer churn from 35% to 20%
+Perplexity: 156.37
+
+Sentence 24
+Text: ●​ repeat purchase rate: increase the percentage of customers placing multiple orders
+Perplexity: 414.86
+
+Sentence 25
+Text: ●​ customer acquisition cost (cac): reduce spending required to acquire each new customer
+Perplexity: 641.95
+
+Sentence 26
+Text: freshcart does not necessarily need more customers; it needs more profitable and loyal customers
+Perplexity: 159.98
+
+Sentence 27
+Text: by optimizing delivery operations, improving customer retention and controlling acquisition costs, the company can achieve sustainable growth while gradually recovering its profit margin
+Perplexity: 198.28
+AI likelihood: 0.0
+Average perplexity: 494.26
+Burstiness: 1.2009
+Status: analyzed
+
+Document: video_original
+Word count: 90
+
+SENTENCE-LEVEL ANALYSIS
+
+Sentence 1
+Text: hello, this is team 17 submission for the fresh card problem
+Perplexity: 979.97
+
+Sentence 2
+Text: so the problem was that their profit margin fell from 10 to 9% when their orders doubled from 40,000 to 85,000 per month
+Perplexity: 44.83
+
+Sentence 3
+Text: to solve this type of issue, we should introduce multiple delivery partners and ensure that we implement live delivery tracking and track our delivery agents according to and also to reduce the customer retention
+Perplexity: 132.84
+
+Sentence 4
+Text: we should apply some famous customer retention techniques and implement them to reduce the customer reduction and increase the profit margin again
+Perplexity: 185.64
+AI likelihood: 0.0
+Average perplexity: 335.82
+Burstiness: 1.1175
+Status: analyzed
+
+Document: video_reads_source
+Word count: 95
+
+SENTENCE-LEVEL ANALYSIS
+
+Sentence 1
+Text: look, this is the submission of team 18 for the fresh cards face competition
+Perplexity: 467.68
+
+Sentence 2
+Text: so the main problem the discount route has is that it ends up attracting quick buyers and it's into the margins of the products in order to attract steady attractive buyers
+Perplexity: 99.87
+
+Sentence 3
+Text: we offer a welcome offer and free delivery once a certain card amount is reached and start actual rewarding from the second order
+Perplexity: 377.89
+
+Sentence 4
+Text: and the third order in terms of points reading this creates the habit of shop more unlocking first delivery experience also matters for the first time buyers
+Perplexity: 910.52
+AI likelihood: 11.17
+Average perplexity: 463.99
+Burstiness: 0.6278
+Status: analyzed

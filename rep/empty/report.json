@@ -1,0 +1,18 @@
+{
+    "document_id": "empty.pdf",
+    "doc_id": "empty",
+    "status": "not_scored",
+    "total_integrity_risk": "NOT_SCORED",
+    "scores": {
+        "peer_similarity_percentage": null,
+        "external_similarity_percentage": null,
+        "ai_generated_probability": null,
+        "ai_score_note": "raw classifier score, experimental; not used in the risk level"
+    },
+    "peer_matches": [],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "explanations": "Could not read PDF: Cannot open empty file: filename='sample_submissions\\\\empty.pdf'.",
+    "template_sentences_excluded": 0,
+    "warning": "Could not read PDF: Cannot open empty file: filename='sample_submissions\\\\empty.pdf'."
+}

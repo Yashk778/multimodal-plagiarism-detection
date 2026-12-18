@@ -1,0 +1,18 @@
+{
+    "document_id": "silent.mp4",
+    "doc_id": "silent",
+    "status": "not_scored",
+    "total_integrity_risk": "NOT_SCORED",
+    "scores": {
+        "peer_similarity_percentage": null,
+        "external_similarity_percentage": null,
+        "ai_generated_probability": null,
+        "ai_score_note": "raw classifier score, experimental; not used in the risk level"
+    },
+    "peer_matches": [],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "explanations": "No speech detected in the audio",
+    "template_sentences_excluded": 0,
+    "warning": "No speech detected in the audio"
+}

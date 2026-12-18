@@ -1,0 +1,38 @@
+{
+    "document_id": "external_copy.pdf",
+    "doc_id": "external_copy",
+    "status": "scored",
+    "total_integrity_risk": "HIGH",
+    "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 50.0,
+        "ai_generated_probability": 1.07,
+        "ai_score_note": "raw classifier score, experimental; not used in the risk level"
+    },
+    "peer_matches": [],
+    "multimodal_matches": [],
+    "external_matches": [
+        {
+            "query_chunk_id": "external_copy::2",
+            "matched_chunk_id": "last_mile_transportation::9",
+            "matched_file": "last_mile_transportation.txt",
+            "similarity_score": 0.881,
+            "query_passage": "drones are very viable for small and lightweight packages since they can avoid traffic by flying directly to a delivery point. delivery robots have been increasingly deployed in recent times for last-mile urban deliveries. this class of vehicles will be largely utilized to make short-distance deliveries through heavy traffic, where the human-driven vehicles go through constant delays. according to ostermeier et al. the truck-and-robot systems have a very promising potential for decreasing logistics costs and urban traffic. by implementing the above idea we can track and measure success along the way.",
+            "matched_passage": "Real-time tracking has become a critical competitive advantage. Last-mile delivery tracking systems provide continuous monitoring of order flow, enabling end-to-end visibility across the process. Autonomous technologies transform LMD by reducing human intervention and enhancing operation efficiency, thereby offering scalable solutions across varied environments. These range from UAV or drones, and Autonomous Ground Vehicles (AGVs) to the very important delivery robots, each performing a key role in the reshaping of how deliveries are to be performed, especially in both urban and rural contexts. Delivery drones, have been important in solving urban congestion and helping raise the speed of delivery. Drones are very viable for small and lightweight packages since they can avoid traffic by flying directly to a delivery point. Delivery robots have been increasingly deployed in recent times for last-mile urban deliveries. This class of vehicles will be largely utilized to make short-distance deliveries through heavy traffic, where the human-driven vehicles go through constant delays.",
+            "location": {
+                "query_page": 1
+            },
+            "similarity_scores": {
+                "cosine_similarity": 0.881,
+                "trigram_jaccard": 0.2941,
+                "trigram_containment": 0.618
+            },
+            "match_type": "near_verbatim",
+            "match_tier": "strong",
+            "match_category": "external",
+            "is_multimodal": false
+        }
+    ],
+    "explanations": "Risk is HIGH: peer 0.00%, external 50.00% (HIGH at 50% or more, MEDIUM at 25% or more). Peer similarity is 0.00%. External similarity is 50.00%. Matching reference files: last_mile_transportation.txt. AI probability is a raw classifier score and is experimental; it is not used in the risk level. 9 template sentences excluded.",
+    "template_sentences_excluded": 9
+}

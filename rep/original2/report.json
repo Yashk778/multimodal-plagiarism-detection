@@ -1,0 +1,17 @@
+{
+    "document_id": "original2.pdf",
+    "doc_id": "original2",
+    "status": "scored",
+    "total_integrity_risk": "LOW",
+    "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 0.03,
+        "ai_score_note": "raw classifier score, experimental; not used in the risk level"
+    },
+    "peer_matches": [],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "explanations": "Risk is LOW: peer 0.00%, external 0.00% (HIGH at 50% or more, MEDIUM at 25% or more). Peer similarity is 0.00%. External similarity is 0.00% across the reference database. AI probability is a raw classifier score and is experimental; it is not used in the risk level. 9 template sentences excluded.",
+    "template_sentences_excluded": 9
+}

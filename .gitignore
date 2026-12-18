@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -10,6 +11,7 @@ venv/
 # Secrets
 .env
 .env.*
+!.env.example
 
 # Generated outputs
 outputs/
@@ -18,12 +20,13 @@ outputs/
 temp/
 *.wav
 
-
 # Model/cache files
 .cache/
 models/
 
+# Local files
 /wikis.txt
+
 # Local validation and testing
 /check_manifest.py
 /tests/

@@ -13,11 +13,11 @@ def extract_docx(filepath):
     try:
         document = Document(filepath)
 
-        # Extracting paragraphs and tables from the document body
+        #extracting paragraphs and tables from the document body
         for index, item in enumerate(document.iter_inner_content(), start=1):
 
             if isinstance(item, Table):                   
-                text = "\n".join(                           # joins all rows using newline
+                text = "\n".join(                           #joins all rows using newline
                     "|".join(cell.text.strip() for cell in row.cells)
                     for row in item.rows
                 )
@@ -41,7 +41,7 @@ def extract_docx(filepath):
                     }
                 })
 
-        # Extract headers and footers (kept separate from the body text)
+        #extract headers and footers (kept separate from the body text)
         for section_index, section in enumerate(document.sections, start=1):
             for part_name, part in [("header", section.header),
                                     ("footer", section.footer)]:
@@ -65,7 +65,7 @@ def extract_docx(filepath):
     if not records and not errors:                          
         warnings.append("DOCX contains no body text")
 
-    # NEW: one status so the pipeline and the report can tell outcomes apart
+    #one status so the pipeline and the report can tell outcomes apart
     if not errors and not warnings:
         status = "ok"
     elif errors and not records:
